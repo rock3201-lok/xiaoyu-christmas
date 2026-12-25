@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#13223b"/>
+      <stop offset="100%" stop-color="#223b60"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#f8d486" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f8d486" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="180" height="180" rx="40" fill="url(#bg)"/>
+  <circle cx="90" cy="78" r="70" fill="url(#glow)"/>
+  <circle cx="36" cy="36" r="2.5" fill="#fbf4e4" opacity="0.8"/>
+  <circle cx="144" cy="32" r="3" fill="#e4b153"/>
+  <circle cx="152" cy="72" r="2" fill="#fbf4e4" opacity="0.7"/>
+  <circle cx="28" cy="84" r="2.2" fill="#fbf4e4" opacity="0.7"/>
+  <!-- Storybook Snow Globe & Envelope Crest -->
+  <rect x="34" y="98" width="112" height="56" rx="12" fill="#fbf4e4" stroke="#e4b153" stroke-width="3"/>
+  <path d="M36 102 L90 134 L144 102" fill="none" stroke="#decba6" stroke-width="3" stroke-linecap="round"/>
+  <!-- Nordic Pine Tree rising from envelope -->
+  <polygon points="90,26 62,68 118,68" fill="#2e6a54"/>
+  <polygon points="90,46 54,92 126,92" fill="#397e64"/>
+  <polygon points="90,66 48,110 132,110" fill="#2e6a54"/>
+  <!-- Brass Star Topper -->
+  <polygon points="90,14 94,23 104,24 96,30 98,40 90,35 82,40 84,30 76,24 86,23" fill="#f3c567"/>
+  <!-- Ornaments -->
+  <circle cx="76" cy="64" r="5" fill="#c84b47"/>
+  <circle cx="104" cy="78" r="5.5" fill="#e4b153"/>
+  <circle cx="80" cy="94" r="5" fill="#e58f8a"/>
+  <circle cx="108" cy="98" r="4.5" fill="#dcebf7"/>
+  <!-- Berry Wax Seal with Musical Eighth Note -->
+  <circle cx="90" cy="132" r="18" fill="#c84b47" stroke="#9c3330" stroke-width="2.5"/>
+  <circle cx="90" cy="132" r="13.5" fill="none" stroke="#f3c567" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <path d="M88 125 V136 A4 3.5 0 1 1 85 133" fill="#fbf4e4" stroke="#fbf4e4" stroke-width="2" stroke-linecap="round"/>
+  <path d="M88 125 L96 123 V127 L88 129 Z" fill="#fbf4e4"/>
+</svg>

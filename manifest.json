@@ -1,0 +1,21 @@
+{
+  "name": "给小羽的圣诞夜奇遇卡 · Love Actually",
+  "short_name": "小羽圣诞卡",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101b2e",
+  "theme_color": "#101b2e",
+  "icons": [
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
